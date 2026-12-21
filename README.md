@@ -29,7 +29,7 @@ An end-to-end **MPI data-quality** project using **SQL, Python and Power BI**, r
 ## Results
 
 ### Synthea (2,214 source records, 1,171 real patients, 5 source systems)
-| Metric | Engine only | After data-steward review |
+| Metric | Engine only | After simulated steward review* |
 |---|---|---|
 | Match precision | 100% | **100%** |
 | Match recall | 79.7% | **97.0%** |
@@ -38,11 +38,13 @@ An end-to-end **MPI data-quality** project using **SQL, Python and Power BI**, r
 | DQ exceptions raised | 341 | |
 
 ### Stress test (2,875 records, 1,552 people, including twins)
-| Metric | Engine only | After data-steward review |
+| Metric | Engine only | After simulated steward review* |
 |---|---|---|
 | Match precision | 98.9% | **100%** |
 | Match recall | 90.1% | **96.1%** |
 | False merges (overlays) | 20 pair links | **0** (12 records unmerged) |
+
+\*The steward review is simulated: decisions come from the ground truth, so these figures are a best case that assumes every review is correct. The engine-only column is the measured matching performance.
 
 ### Threshold tuning (`src/threshold_sweep.py`)
 | Auto-merge threshold | Synthea recall | Synthea false links | Stress-test recall | Stress-test false links |
@@ -52,7 +54,7 @@ An end-to-end **MPI data-quality** project using **SQL, Python and Power BI**, r
 | **65 (chosen)** | 79.7% | 0 | 90.1% | 20 |
 | 75 | 76.2% | 0 | 76.9% | 0 |
 
-**Decision:** On Synthea alone, a lower threshold looks safe. It isn't, because Synthea contains no twins or shared-household records. On the stress test, lowering the threshold to 45 nearly doubles false merges (20 to 38 links). So the threshold stays at **65**, with a **45-64 manual-review band**. Recall is recovered by human review, not by riskier auto-merging. The remaining 20 false links all come from one pattern (twins with no ID), and a rule change for that is proposed in `docs/Root_Cause_Analysis.md`.
+**Decision:** On Synthea alone, a lower threshold looks safe. It isn't, because Synthea contains no twins or shared-household records. On the stress test, lowering the threshold to 45 nearly doubles false merges (20 to 38 links). On the stress test, 70 would halve false links (20 to 10) and 75 would remove them, at the cost of recall (87.9% and 76.9%). The threshold is currently **65**, a trade-off that favours recall and accepts those 20 false links until the twin rule is added, with a **45-64 manual-review band**. Recall is recovered by human review, not by riskier auto-merging. The remaining 20 false links all come from one pattern (twins with no ID), and a rule change for that is proposed in `docs/Root_Cause_Analysis.md`.
 
 Why Synthea's engine-only recall is lower: Synthea has **no phone numbers**, so a duplicate that is missing its SSN can score at most 60. That is below auto-merge, so it goes to review by design.
 

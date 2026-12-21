@@ -1,19 +1,19 @@
 exception_id,rule_id,source_record_id,source_system,field_name,bad_value,status,assigned_to,opened_date,closed_date,root_cause,corrective_action
-1,DQ001,S001630,CLINIC_C,first_name,nan,In Progress,CLINIC_C Registration,2026-11-05,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-2,DQ001,S001492,CLINIC_C,first_name,nan,Closed,CLINIC_C Registration,2026-10-27,2026-10-30,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-3,DQ001,S002178,CLINIC_C,first_name,nan,Closed,CLINIC_C Registration,2026-10-09,2026-10-28,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-4,DQ001,S000323,HOSPITAL_B,first_name,nan,Open,HOSPITAL_B Registration,2026-12-09,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-5,DQ001,S001272,HOSPITAL_B,first_name,nan,Closed,HOSPITAL_B Registration,2026-11-19,2026-12-03,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-6,DQ001,S001973,HOSPITAL_B,first_name,nan,Closed,HOSPITAL_B Registration,2026-10-24,2026-10-27,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-7,DQ001,S001561,HOSPITAL_A,first_name,nan,Closed,HOSPITAL_A Registration,2026-10-07,2026-10-26,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-8,DQ001,S000971,NATIONAL_REG,first_name,nan,Open,NATIONAL_REG Registration,2026-12-01,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-9,DQ001,S002110,CLINIC_C,first_name,nan,Closed,CLINIC_C Registration,2026-09-27,2026-09-29,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-10,DQ001,S001947,CLINIC_C,first_name,nan,Closed,CLINIC_C Registration,2026-10-04,2026-10-06,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-11,DQ001,S000442,NATIONAL_REG,first_name,nan,Closed,NATIONAL_REG Registration,2026-11-18,2026-11-23,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-12,DQ001,S001446,LAB_D,first_name,nan,Closed,LAB_D Registration,2026-11-09,2026-11-27,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-13,DQ001,S001439,HOSPITAL_B,first_name,nan,In Progress,HOSPITAL_B Registration,2026-12-01,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-14,DQ001,S001735,NATIONAL_REG,first_name,nan,Closed,NATIONAL_REG Registration,2026-10-06,2026-10-12,Mandatory field not enforced at registration,Make first name mandatory in registration screen
-15,DQ001,S001239,LAB_D,first_name,nan,In Progress,LAB_D Registration,2026-12-03,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+1,DQ001,S001630,CLINIC_C,first_name,,In Progress,CLINIC_C Registration,2026-11-05,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+2,DQ001,S001492,CLINIC_C,first_name,,Closed,CLINIC_C Registration,2026-10-27,2026-10-30,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+3,DQ001,S002178,CLINIC_C,first_name,,Closed,CLINIC_C Registration,2026-10-09,2026-10-28,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+4,DQ001,S000323,HOSPITAL_B,first_name,,Open,HOSPITAL_B Registration,2026-12-09,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+5,DQ001,S001272,HOSPITAL_B,first_name,,Closed,HOSPITAL_B Registration,2026-11-19,2026-12-03,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+6,DQ001,S001973,HOSPITAL_B,first_name,,Closed,HOSPITAL_B Registration,2026-10-24,2026-10-27,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+7,DQ001,S001561,HOSPITAL_A,first_name,,Closed,HOSPITAL_A Registration,2026-10-07,2026-10-26,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+8,DQ001,S000971,NATIONAL_REG,first_name,,Open,NATIONAL_REG Registration,2026-12-01,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+9,DQ001,S002110,CLINIC_C,first_name,,Closed,CLINIC_C Registration,2026-09-27,2026-09-29,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+10,DQ001,S001947,CLINIC_C,first_name,,Closed,CLINIC_C Registration,2026-10-04,2026-10-06,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+11,DQ001,S000442,NATIONAL_REG,first_name,,Closed,NATIONAL_REG Registration,2026-11-18,2026-11-23,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+12,DQ001,S001446,LAB_D,first_name,,Closed,LAB_D Registration,2026-11-09,2026-11-27,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+13,DQ001,S001439,HOSPITAL_B,first_name,,In Progress,HOSPITAL_B Registration,2026-12-01,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+14,DQ001,S001735,NATIONAL_REG,first_name,,Closed,NATIONAL_REG Registration,2026-10-06,2026-10-12,Mandatory field not enforced at registration,Make first name mandatory in registration screen
+15,DQ001,S001239,LAB_D,first_name,,In Progress,LAB_D Registration,2026-12-03,,Mandatory field not enforced at registration,Make first name mandatory in registration screen
 16,DQ003,S000519,CLINIC_C,dob,2027-01-09,Closed,CLINIC_C Registration,2026-09-26,2026-09-30,"Free-text date entry, no future-date validation",Add date picker and future-date block
 17,DQ003,S001072,NATIONAL_REG,dob,2027-09-04,Closed,NATIONAL_REG Registration,2026-10-07,2026-10-26,"Free-text date entry, no future-date validation",Add date picker and future-date block
 18,DQ003,S001534,CLINIC_C,dob,2027-06-27,Open,CLINIC_C Registration,2026-12-09,,"Free-text date entry, no future-date validation",Add date picker and future-date block
@@ -34,151 +34,151 @@ exception_id,rule_id,source_record_id,source_system,field_name,bad_value,status,
 33,DQ004,S001523,HOSPITAL_A,dob,1890-01-01,Closed,HOSPITAL_A Registration,2026-11-12,2026-12-04,Default/placeholder date used when DOB unknown,Use 'DOB unknown' flag instead of dummy date
 34,DQ005,S002169,HOSPITAL_A,gender,Unknown,Closed,HOSPITAL_A Registration,2026-12-08,2026-12-13,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 35,DQ005,S001201,HOSPITAL_A,gender,Unknown,Closed,HOSPITAL_A Registration,2026-09-25,2026-10-17,Source uses different gender code set,Map source codes in ETL; reject unmapped values
-36,DQ005,S001111,NATIONAL_REG,gender,nan,Closed,NATIONAL_REG Registration,2026-10-20,2026-11-02,Source uses different gender code set,Map source codes in ETL; reject unmapped values
+36,DQ005,S001111,NATIONAL_REG,gender,,Closed,NATIONAL_REG Registration,2026-10-20,2026-11-02,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 37,DQ005,S000837,HOSPITAL_B,gender,1,Closed,HOSPITAL_B Registration,2026-11-02,2026-11-17,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 38,DQ005,S001279,NATIONAL_REG,gender,Unknown,Closed,NATIONAL_REG Registration,2026-11-01,2026-11-05,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 39,DQ005,S002200,NATIONAL_REG,gender,X,Closed,NATIONAL_REG Registration,2026-10-14,2026-11-08,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 40,DQ005,S001107,HOSPITAL_A,gender,X,Closed,HOSPITAL_A Registration,2026-11-10,2026-11-18,Source uses different gender code set,Map source codes in ETL; reject unmapped values
-41,DQ005,S000469,NATIONAL_REG,gender,nan,Closed,NATIONAL_REG Registration,2026-10-27,2026-11-12,Source uses different gender code set,Map source codes in ETL; reject unmapped values
+41,DQ005,S000469,NATIONAL_REG,gender,,Closed,NATIONAL_REG Registration,2026-10-27,2026-11-12,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 42,DQ005,S000141,LAB_D,gender,X,Closed,LAB_D Registration,2026-12-06,2026-12-13,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 43,DQ005,S001097,NATIONAL_REG,gender,1,Closed,NATIONAL_REG Registration,2026-10-07,2026-10-12,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 44,DQ005,S001622,HOSPITAL_A,gender,1,In Progress,HOSPITAL_A Registration,2026-10-22,,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 45,DQ005,S001794,CLINIC_C,gender,1,Closed,CLINIC_C Registration,2026-11-11,2026-11-23,Source uses different gender code set,Map source codes in ETL; reject unmapped values
-46,DQ005,S000936,CLINIC_C,gender,nan,In Progress,CLINIC_C Registration,2026-10-29,,Source uses different gender code set,Map source codes in ETL; reject unmapped values
-47,DQ005,S001842,HOSPITAL_A,gender,nan,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-02,Source uses different gender code set,Map source codes in ETL; reject unmapped values
+46,DQ005,S000936,CLINIC_C,gender,,In Progress,CLINIC_C Registration,2026-10-29,,Source uses different gender code set,Map source codes in ETL; reject unmapped values
+47,DQ005,S001842,HOSPITAL_A,gender,,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-02,Source uses different gender code set,Map source codes in ETL; reject unmapped values
 48,DQ005,S000601,HOSPITAL_A,gender,Unknown,In Progress,HOSPITAL_A Registration,2026-11-17,,Source uses different gender code set,Map source codes in ETL; reject unmapped values
-49,DQ006,S000582,NATIONAL_REG,national_id,nan,Open,NATIONAL_REG Registration,2026-12-15,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-50,DQ006,S000180,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-02,2026-10-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-51,DQ006,S001390,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-12-16,2026-12-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-52,DQ006,S001194,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-09-29,2026-10-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-53,DQ006,S000169,CLINIC_C,national_id,nan,In Progress,CLINIC_C Registration,2026-10-12,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-54,DQ006,S000333,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-09-24,2026-09-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-55,DQ006,S001966,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-10-19,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-56,DQ006,S000965,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-10-06,2026-10-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-57,DQ006,S002080,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-27,2026-11-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-58,DQ006,S001743,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-26,2026-10-29,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-59,DQ006,S000164,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-11-20,2026-11-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-60,DQ006,S000436,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-11-03,2026-11-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-61,DQ006,S000950,CLINIC_C,national_id,nan,Open,CLINIC_C Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-62,DQ006,S000221,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-09,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-63,DQ006,S001810,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-09-29,2026-10-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-64,DQ006,S000122,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-09-29,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-65,DQ006,S000922,HOSPITAL_A,national_id,nan,In Progress,HOSPITAL_A Registration,2026-11-14,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-66,DQ006,S001466,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-09-30,2026-10-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-67,DQ006,S000963,LAB_D,national_id,nan,Open,LAB_D Registration,2026-12-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-68,DQ006,S001976,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-18,2026-10-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-69,DQ006,S001235,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-12-06,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-70,DQ006,S001693,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-11-13,2026-12-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-71,DQ006,S000050,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-11-26,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-72,DQ006,S000072,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-10,2026-11-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-73,DQ006,S001812,CLINIC_C,national_id,nan,In Progress,CLINIC_C Registration,2026-10-08,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-74,DQ006,S000817,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-10,2026-10-31,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-75,DQ006,S001300,LAB_D,national_id,nan,In Progress,LAB_D Registration,2026-12-05,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-76,DQ006,S001367,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-13,2026-11-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-77,DQ006,S001510,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-11-01,2026-11-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-78,DQ006,S001741,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-08,2026-10-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-79,DQ006,S001055,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-09-26,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-80,DQ006,S001642,LAB_D,national_id,nan,Open,LAB_D Registration,2026-11-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-81,DQ006,S001462,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-26,2026-11-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-82,DQ006,S002138,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-21,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-83,DQ006,S001606,NATIONAL_REG,national_id,nan,Open,NATIONAL_REG Registration,2026-12-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-84,DQ006,S001422,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-11-11,2026-11-18,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-85,DQ006,S001388,NATIONAL_REG,national_id,nan,In Progress,NATIONAL_REG Registration,2026-09-30,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-86,DQ006,S001651,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-20,2026-11-13,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-87,DQ006,S000344,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-11-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-88,DQ006,S000183,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-31,2026-11-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-89,DQ006,S000837,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-11-17,2026-11-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-90,DQ006,S000188,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-20,2026-12-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-91,DQ006,S002015,LAB_D,national_id,nan,Open,LAB_D Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-92,DQ006,S001086,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-09-24,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-93,DQ006,S001955,HOSPITAL_A,national_id,nan,Open,HOSPITAL_A Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-94,DQ006,S001321,HOSPITAL_A,national_id,nan,Open,HOSPITAL_A Registration,2026-12-01,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-95,DQ006,S000287,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-21,2026-11-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-96,DQ006,S000758,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-10-22,2026-11-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-97,DQ006,S001186,HOSPITAL_A,national_id,nan,Open,HOSPITAL_A Registration,2026-12-05,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-98,DQ006,S002027,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-27,2026-11-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-99,DQ006,S001776,LAB_D,national_id,nan,In Progress,LAB_D Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-100,DQ006,S000833,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-11-25,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-101,DQ006,S001000,NATIONAL_REG,national_id,nan,In Progress,NATIONAL_REG Registration,2026-12-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-102,DQ006,S001691,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-18,2026-10-23,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-103,DQ006,S000458,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-09-29,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-104,DQ006,S001871,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-09-23,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-105,DQ006,S001382,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-106,DQ006,S000327,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-12-14,2026-12-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-107,DQ006,S001905,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-10,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-108,DQ006,S002109,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-10-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-109,DQ006,S001008,HOSPITAL_A,national_id,nan,Open,HOSPITAL_A Registration,2026-11-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-110,DQ006,S000517,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-19,2026-11-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-111,DQ006,S000478,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-09,2026-12-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-112,DQ006,S000334,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-02,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-113,DQ006,S000194,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-10-24,2026-10-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-114,DQ006,S001371,CLINIC_C,national_id,nan,In Progress,CLINIC_C Registration,2026-11-01,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-115,DQ006,S001643,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-09-23,2026-10-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-116,DQ006,S001299,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-24,2026-11-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-117,DQ006,S002194,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-30,2026-12-01,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-118,DQ006,S000067,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-21,2026-11-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-119,DQ006,S000145,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-120,DQ006,S001488,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-13,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-121,DQ006,S000365,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-09-28,2026-10-16,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-122,DQ006,S001860,NATIONAL_REG,national_id,nan,In Progress,NATIONAL_REG Registration,2026-12-09,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-123,DQ006,S000214,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-10-11,2026-10-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-124,DQ006,S000645,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-12-03,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-125,DQ006,S000546,HOSPITAL_A,national_id,nan,In Progress,HOSPITAL_A Registration,2026-12-09,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-126,DQ006,S002096,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-11-11,2026-11-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-127,DQ006,S000900,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-13,2026-10-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-128,DQ006,S000081,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-12-08,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-129,DQ006,S000166,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-11-11,2026-11-29,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-130,DQ006,S000249,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-16,2026-10-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-131,DQ006,S001786,NATIONAL_REG,national_id,nan,In Progress,NATIONAL_REG Registration,2026-10-11,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-132,DQ006,S000698,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-11-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-133,DQ006,S001646,CLINIC_C,national_id,nan,Open,CLINIC_C Registration,2026-11-21,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-134,DQ006,S001253,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-29,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-135,DQ006,S001971,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-21,2026-11-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-136,DQ006,S000492,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-16,2026-11-23,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-137,DQ006,S000954,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-08,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-138,DQ006,S000569,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-11-27,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-139,DQ006,S001589,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-09-25,2026-09-30,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-140,DQ006,S000663,CLINIC_C,national_id,nan,In Progress,CLINIC_C Registration,2026-11-14,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-141,DQ006,S001732,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-18,2026-10-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-142,DQ006,S000761,LAB_D,national_id,nan,In Progress,LAB_D Registration,2026-10-27,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-143,DQ006,S002112,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-11-26,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-144,DQ006,S001517,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-11-18,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-145,DQ006,S002172,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-12,2026-10-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-146,DQ006,S000397,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-21,2026-11-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-147,DQ006,S001016,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-31,2026-11-18,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-148,DQ006,S001636,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-10-19,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-149,DQ006,S001071,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-28,2026-11-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-150,DQ006,S000704,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-11-09,2026-11-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-151,DQ006,S001142,HOSPITAL_A,national_id,nan,Open,HOSPITAL_A Registration,2026-12-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-152,DQ006,S001881,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-11-17,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-153,DQ006,S000838,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-12-03,2026-12-08,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-154,DQ006,S000575,HOSPITAL_B,national_id,nan,Open,HOSPITAL_B Registration,2026-12-11,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-155,DQ006,S000685,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-23,2026-11-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-156,DQ006,S000246,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-23,2026-11-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-157,DQ006,S001312,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-11-13,2026-12-01,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-158,DQ006,S000302,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-12,2026-11-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-159,DQ006,S000158,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-11-05,2026-11-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-160,DQ006,S000688,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-23,2026-11-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-161,DQ006,S001219,LAB_D,national_id,nan,In Progress,LAB_D Registration,2026-11-12,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-162,DQ006,S001416,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-09-26,2026-10-05,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-163,DQ006,S000822,HOSPITAL_B,national_id,nan,In Progress,HOSPITAL_B Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-164,DQ006,S000914,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-18,2026-11-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-165,DQ006,S001697,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-19,2026-11-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-166,DQ006,S000404,LAB_D,national_id,nan,In Progress,LAB_D Registration,2026-10-24,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-167,DQ006,S001123,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-12,2026-11-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-168,DQ006,S000660,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-10,2026-10-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-169,DQ006,S000401,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-11-26,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-170,DQ006,S001440,CLINIC_C,national_id,nan,Open,CLINIC_C Registration,2026-11-21,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-171,DQ006,S001662,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-09-27,2026-10-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-172,DQ006,S000318,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-11-20,2026-12-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-173,DQ006,S000649,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-11-24,2026-11-25,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-174,DQ006,S001283,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-11-14,2026-11-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-175,DQ006,S002161,LAB_D,national_id,nan,Closed,LAB_D Registration,2026-10-13,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-176,DQ006,S000796,HOSPITAL_B,national_id,nan,Closed,HOSPITAL_B Registration,2026-10-12,2026-10-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-177,DQ006,S001752,HOSPITAL_A,national_id,nan,In Progress,HOSPITAL_A Registration,2026-12-03,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-178,DQ006,S001864,CLINIC_C,national_id,nan,Closed,CLINIC_C Registration,2026-09-24,2026-10-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-179,DQ006,S000201,HOSPITAL_A,national_id,nan,Closed,HOSPITAL_A Registration,2026-10-08,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
-180,DQ006,S001276,NATIONAL_REG,national_id,nan,Closed,NATIONAL_REG Registration,2026-10-13,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+49,DQ006,S000582,NATIONAL_REG,national_id,,Open,NATIONAL_REG Registration,2026-12-15,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+50,DQ006,S000180,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-02,2026-10-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+51,DQ006,S001390,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-12-16,2026-12-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+52,DQ006,S001194,LAB_D,national_id,,Closed,LAB_D Registration,2026-09-29,2026-10-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+53,DQ006,S000169,CLINIC_C,national_id,,In Progress,CLINIC_C Registration,2026-10-12,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+54,DQ006,S000333,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-09-24,2026-09-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+55,DQ006,S001966,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-10-19,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+56,DQ006,S000965,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-10-06,2026-10-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+57,DQ006,S002080,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-27,2026-11-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+58,DQ006,S001743,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-26,2026-10-29,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+59,DQ006,S000164,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-11-20,2026-11-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+60,DQ006,S000436,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-11-03,2026-11-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+61,DQ006,S000950,CLINIC_C,national_id,,Open,CLINIC_C Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+62,DQ006,S000221,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-09,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+63,DQ006,S001810,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-09-29,2026-10-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+64,DQ006,S000122,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-09-29,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+65,DQ006,S000922,HOSPITAL_A,national_id,,In Progress,HOSPITAL_A Registration,2026-11-14,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+66,DQ006,S001466,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-09-30,2026-10-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+67,DQ006,S000963,LAB_D,national_id,,Open,LAB_D Registration,2026-12-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+68,DQ006,S001976,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-18,2026-10-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+69,DQ006,S001235,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-12-06,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+70,DQ006,S001693,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-11-13,2026-12-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+71,DQ006,S000050,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-11-26,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+72,DQ006,S000072,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-10,2026-11-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+73,DQ006,S001812,CLINIC_C,national_id,,In Progress,CLINIC_C Registration,2026-10-08,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+74,DQ006,S000817,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-10,2026-10-31,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+75,DQ006,S001300,LAB_D,national_id,,In Progress,LAB_D Registration,2026-12-05,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+76,DQ006,S001367,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-13,2026-11-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+77,DQ006,S001510,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-11-01,2026-11-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+78,DQ006,S001741,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-08,2026-10-19,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+79,DQ006,S001055,LAB_D,national_id,,Closed,LAB_D Registration,2026-09-26,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+80,DQ006,S001642,LAB_D,national_id,,Open,LAB_D Registration,2026-11-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+81,DQ006,S001462,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-26,2026-11-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+82,DQ006,S002138,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-21,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+83,DQ006,S001606,NATIONAL_REG,national_id,,Open,NATIONAL_REG Registration,2026-12-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+84,DQ006,S001422,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-11-11,2026-11-18,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+85,DQ006,S001388,NATIONAL_REG,national_id,,In Progress,NATIONAL_REG Registration,2026-09-30,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+86,DQ006,S001651,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-20,2026-11-13,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+87,DQ006,S000344,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-11-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+88,DQ006,S000183,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-31,2026-11-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+89,DQ006,S000837,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-11-17,2026-11-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+90,DQ006,S000188,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-20,2026-12-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+91,DQ006,S002015,LAB_D,national_id,,Open,LAB_D Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+92,DQ006,S001086,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-09-24,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+93,DQ006,S001955,HOSPITAL_A,national_id,,Open,HOSPITAL_A Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+94,DQ006,S001321,HOSPITAL_A,national_id,,Open,HOSPITAL_A Registration,2026-12-01,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+95,DQ006,S000287,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-21,2026-11-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+96,DQ006,S000758,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-10-22,2026-11-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+97,DQ006,S001186,HOSPITAL_A,national_id,,Open,HOSPITAL_A Registration,2026-12-05,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+98,DQ006,S002027,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-27,2026-11-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+99,DQ006,S001776,LAB_D,national_id,,In Progress,LAB_D Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+100,DQ006,S000833,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-11-25,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+101,DQ006,S001000,NATIONAL_REG,national_id,,In Progress,NATIONAL_REG Registration,2026-12-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+102,DQ006,S001691,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-18,2026-10-23,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+103,DQ006,S000458,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-09-29,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+104,DQ006,S001871,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-09-23,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+105,DQ006,S001382,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+106,DQ006,S000327,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-12-14,2026-12-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+107,DQ006,S001905,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-10,2026-10-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+108,DQ006,S002109,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-10-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+109,DQ006,S001008,HOSPITAL_A,national_id,,Open,HOSPITAL_A Registration,2026-11-22,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+110,DQ006,S000517,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-19,2026-11-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+111,DQ006,S000478,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-09,2026-12-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+112,DQ006,S000334,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-02,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+113,DQ006,S000194,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-10-24,2026-10-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+114,DQ006,S001371,CLINIC_C,national_id,,In Progress,CLINIC_C Registration,2026-11-01,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+115,DQ006,S001643,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-09-23,2026-10-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+116,DQ006,S001299,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-24,2026-11-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+117,DQ006,S002194,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-30,2026-12-01,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+118,DQ006,S000067,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-21,2026-11-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+119,DQ006,S000145,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-12-16,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+120,DQ006,S001488,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-27,2026-12-13,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+121,DQ006,S000365,LAB_D,national_id,,Closed,LAB_D Registration,2026-09-28,2026-10-16,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+122,DQ006,S001860,NATIONAL_REG,national_id,,In Progress,NATIONAL_REG Registration,2026-12-09,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+123,DQ006,S000214,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-10-11,2026-10-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+124,DQ006,S000645,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-12-03,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+125,DQ006,S000546,HOSPITAL_A,national_id,,In Progress,HOSPITAL_A Registration,2026-12-09,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+126,DQ006,S002096,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-11-11,2026-11-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+127,DQ006,S000900,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-13,2026-10-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+128,DQ006,S000081,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-12-08,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+129,DQ006,S000166,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-11-11,2026-11-29,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+130,DQ006,S000249,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-16,2026-10-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+131,DQ006,S001786,NATIONAL_REG,national_id,,In Progress,NATIONAL_REG Registration,2026-10-11,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+132,DQ006,S000698,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-11-13,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+133,DQ006,S001646,CLINIC_C,national_id,,Open,CLINIC_C Registration,2026-11-21,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+134,DQ006,S001253,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-29,2026-12-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+135,DQ006,S001971,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-21,2026-11-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+136,DQ006,S000492,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-16,2026-11-23,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+137,DQ006,S000954,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-08,2026-12-03,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+138,DQ006,S000569,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-11-27,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+139,DQ006,S001589,LAB_D,national_id,,Closed,LAB_D Registration,2026-09-25,2026-09-30,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+140,DQ006,S000663,CLINIC_C,national_id,,In Progress,CLINIC_C Registration,2026-11-14,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+141,DQ006,S001732,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-18,2026-10-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+142,DQ006,S000761,LAB_D,national_id,,In Progress,LAB_D Registration,2026-10-27,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+143,DQ006,S002112,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-11-26,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+144,DQ006,S001517,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-11-18,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+145,DQ006,S002172,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-12,2026-10-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+146,DQ006,S000397,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-21,2026-11-24,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+147,DQ006,S001016,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-31,2026-11-18,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+148,DQ006,S001636,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-10-19,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+149,DQ006,S001071,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-28,2026-11-17,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+150,DQ006,S000704,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-11-09,2026-11-12,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+151,DQ006,S001142,HOSPITAL_A,national_id,,Open,HOSPITAL_A Registration,2026-12-02,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+152,DQ006,S001881,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-11-17,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+153,DQ006,S000838,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-12-03,2026-12-08,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+154,DQ006,S000575,HOSPITAL_B,national_id,,Open,HOSPITAL_B Registration,2026-12-11,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+155,DQ006,S000685,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-23,2026-11-28,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+156,DQ006,S000246,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-23,2026-11-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+157,DQ006,S001312,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-11-13,2026-12-01,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+158,DQ006,S000302,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-12,2026-11-04,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+159,DQ006,S000158,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-11-05,2026-11-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+160,DQ006,S000688,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-23,2026-11-26,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+161,DQ006,S001219,LAB_D,national_id,,In Progress,LAB_D Registration,2026-11-12,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+162,DQ006,S001416,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-09-26,2026-10-05,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+163,DQ006,S000822,HOSPITAL_B,national_id,,In Progress,HOSPITAL_B Registration,2026-12-06,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+164,DQ006,S000914,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-18,2026-11-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+165,DQ006,S001697,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-19,2026-11-06,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+166,DQ006,S000404,LAB_D,national_id,,In Progress,LAB_D Registration,2026-10-24,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+167,DQ006,S001123,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-12,2026-11-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+168,DQ006,S000660,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-10,2026-10-14,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+169,DQ006,S000401,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-11-26,2026-12-02,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+170,DQ006,S001440,CLINIC_C,national_id,,Open,CLINIC_C Registration,2026-11-21,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+171,DQ006,S001662,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-09-27,2026-10-22,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+172,DQ006,S000318,LAB_D,national_id,,Closed,LAB_D Registration,2026-11-20,2026-12-07,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+173,DQ006,S000649,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-11-24,2026-11-25,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+174,DQ006,S001283,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-11-14,2026-11-15,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+175,DQ006,S002161,LAB_D,national_id,,Closed,LAB_D Registration,2026-10-13,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+176,DQ006,S000796,HOSPITAL_B,national_id,,Closed,HOSPITAL_B Registration,2026-10-12,2026-10-27,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+177,DQ006,S001752,HOSPITAL_A,national_id,,In Progress,HOSPITAL_A Registration,2026-12-03,,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+178,DQ006,S001864,CLINIC_C,national_id,,Closed,CLINIC_C Registration,2026-09-24,2026-10-10,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+179,DQ006,S000201,HOSPITAL_A,national_id,,Closed,HOSPITAL_A Registration,2026-10-08,2026-10-21,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
+180,DQ006,S001276,NATIONAL_REG,national_id,,Closed,NATIONAL_REG Registration,2026-10-13,2026-10-20,ID not captured for walk-in / emergency patients,Follow-up task to capture ID at next visit
 181,DQ007,S000441,CLINIC_C,national_id,9996879,Closed,CLINIC_C Registration,2026-11-17,2026-12-10,ID truncated in interface (field length),Fix interface field length; re-send records
 182,DQ007,S002202,LAB_D,national_id,9996387,Closed,LAB_D Registration,2026-09-26,2026-10-08,ID truncated in interface (field length),Fix interface field length; re-send records
 183,DQ007,S000258,HOSPITAL_A,national_id,9992771,Open,HOSPITAL_A Registration,2026-12-10,,ID truncated in interface (field length),Fix interface field length; re-send records
@@ -288,7 +288,7 @@ exception_id,rule_id,source_record_id,source_system,field_name,bad_value,status,
 287,DQ011,S000925,CLINIC_C,first_name,  TEDDY,Closed,IT - Integration,2026-10-28,2026-11-12,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
 288,DQ011,S000698,HOSPITAL_B,first_name,  DANNY,In Progress,IT - Integration,2026-10-22,,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
 289,DQ011,S000358,HOSPITAL_B,first_name,  PATRICK,Closed,IT - Integration,2026-12-14,2026-12-16,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
-290,DQ011,S000971,NATIONAL_REG,first_name,nan,In Progress,IT - Integration,2026-10-17,,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
+290,DQ011,S000971,NATIONAL_REG,first_name,,In Progress,IT - Integration,2026-10-17,,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
 291,DQ011,S001426,HOSPITAL_A,first_name,  DEWITT,Closed,IT - Integration,2026-10-15,2026-10-28,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
 292,DQ011,S002021,HOSPITAL_A,first_name,  DREW,In Progress,IT - Integration,2026-10-10,,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step
 293,DQ011,S002024,LAB_D,first_name,  CHERRYL,Closed,IT - Integration,2026-10-20,2026-10-24,Source sends untrimmed / upper-case text,Trim and proper-case in ETL standardisation step

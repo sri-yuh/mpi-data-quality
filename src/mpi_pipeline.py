@@ -89,7 +89,7 @@ def build_exception_log(con) -> pd.DataFrame:
         cause, action = ROOT_CAUSE[r.rule_id]
         rows.append({"exception_id": i, "rule_id": r.rule_id, "source_record_id": r.source_record_id,
                      "source_system": r.source_system, "field_name": r.field_name,
-                     "bad_value": None if r.bad_value is None else str(r.bad_value), "status": status,
+                     "bad_value": None if pd.isna(r.bad_value) else str(r.bad_value), "status": status,
                      "assigned_to": f"{r.source_system} Registration" if team == "Registration" else team,
                      "opened_date": opened.isoformat(), "closed_date": closed.isoformat() if closed else None,
                      "root_cause": cause, "corrective_action": action})
