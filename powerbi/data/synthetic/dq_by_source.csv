@@ -1,0 +1,6 @@
+source_system,records,records_with_issue,clean_record_pct
+CLINIC_C,612,88,85.6
+HOSPITAL_A,585,88,85.0
+HOSPITAL_B,559,90,83.9
+LAB_D,581,81,86.1
+NATIONAL_REG,538,84,84.4

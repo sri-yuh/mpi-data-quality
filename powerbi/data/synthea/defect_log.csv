@@ -1,0 +1,317 @@
+defect_id,defect_type,severity,record_id_a,record_id_b,match_score,engine_decision,root_cause,status
+DEF-0001,Missed duplicate,High,S000049,S000050,25.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0002,Missed duplicate,Medium,S000065,S000067,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0003,Missed duplicate,Medium,S000066,S000067,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0004,Missed duplicate,Medium,S000071,S000072,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0005,Missed duplicate,Medium,S000080,S000081,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0006,Missed duplicate,Medium,S000121,S000122,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0007,Missed duplicate,Medium,S000143,S000145,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0008,Missed duplicate,Medium,S000144,S000145,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0009,Missed duplicate,Medium,S000157,S000158,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0010,Missed duplicate,Medium,S000163,S000164,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0011,Missed duplicate,Medium,S000163,S000166,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0012,Missed duplicate,Medium,S000164,S000165,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0013,Missed duplicate,Medium,S000164,S000166,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0014,Missed duplicate,Medium,S000165,S000166,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0015,Missed duplicate,Medium,S000167,S000169,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0016,Missed duplicate,Medium,S000168,S000169,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0017,Missed duplicate,Medium,S000178,S000179,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0018,Missed duplicate,Medium,S000178,S000180,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0019,Missed duplicate,Medium,S000179,S000180,47.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0020,Missed duplicate,Medium,S000182,S000183,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0021,Missed duplicate,Medium,S000185,S000188,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0022,Missed duplicate,Medium,S000186,S000188,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0023,Missed duplicate,Medium,S000187,S000188,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0024,Missed duplicate,Medium,S000191,S000194,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0025,Missed duplicate,Medium,S000192,S000194,47.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0026,Missed duplicate,Medium,S000193,S000194,47.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0027,Missed duplicate,Medium,S000200,S000201,49.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0028,Missed duplicate,Medium,S000211,S000214,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0029,Missed duplicate,Medium,S000212,S000214,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0030,Missed duplicate,Medium,S000213,S000214,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0031,Missed duplicate,Medium,S000219,S000221,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0032,Missed duplicate,Medium,S000220,S000221,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0033,Missed duplicate,Medium,S000221,S000222,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0034,Missed duplicate,Medium,S000245,S000246,47.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0035,Missed duplicate,Medium,S000248,S000249,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0036,Missed duplicate,Medium,S000257,S000258,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0037,Missed duplicate,Medium,S000258,S000259,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0038,Missed duplicate,Medium,S000258,S000260,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0039,Missed duplicate,Medium,S000286,S000287,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0040,Missed duplicate,Medium,S000301,S000302,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0041,Missed duplicate,Medium,S000317,S000318,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0042,Missed duplicate,High,S000323,S000324,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0043,Missed duplicate,Medium,S000326,S000327,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0044,Missed duplicate,Medium,S000331,S000333,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0045,Missed duplicate,Medium,S000331,S000334,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0046,Missed duplicate,Medium,S000332,S000333,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0047,Missed duplicate,Medium,S000332,S000334,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0048,Missed duplicate,Medium,S000333,S000334,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0049,Missed duplicate,Medium,S000342,S000344,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0050,Missed duplicate,Medium,S000343,S000344,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0051,Missed duplicate,Medium,S000364,S000365,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0052,Missed duplicate,High,S000372,S000373,35.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0053,Missed duplicate,Medium,S000378,S000379,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0054,Missed duplicate,Medium,S000396,S000397,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0055,Missed duplicate,Medium,S000399,S000401,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0056,Missed duplicate,Medium,S000400,S000401,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0057,Missed duplicate,Medium,S000403,S000404,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0058,Missed duplicate,Medium,S000435,S000436,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0059,Missed duplicate,Medium,S000436,S000437,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0060,Missed duplicate,Medium,S000436,S000438,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0061,Missed duplicate,High,S000441,S000442,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0062,Missed duplicate,Medium,S000457,S000458,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0063,Missed duplicate,Medium,S000477,S000478,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0064,Missed duplicate,Medium,S000478,S000479,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0065,Missed duplicate,Medium,S000478,S000480,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0066,Missed duplicate,Medium,S000491,S000492,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0067,Missed duplicate,Medium,S000492,S000493,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0068,Missed duplicate,Medium,S000492,S000494,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0069,Missed duplicate,Medium,S000516,S000517,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0070,Missed duplicate,High,S000518,S000519,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0071,Missed duplicate,High,S000519,S000520,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0072,Missed duplicate,Medium,S000543,S000546,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0073,Missed duplicate,Medium,S000544,S000546,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0074,Missed duplicate,Medium,S000545,S000546,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0075,Missed duplicate,High,S000557,S000558,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0076,Missed duplicate,High,S000558,S000559,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0077,Missed duplicate,High,S000558,S000560,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0078,Missed duplicate,Medium,S000568,S000569,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0079,Missed duplicate,Medium,S000569,S000570,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0080,Missed duplicate,Medium,S000572,S000575,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0081,Missed duplicate,Medium,S000573,S000575,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0082,Missed duplicate,Medium,S000574,S000575,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0083,Missed duplicate,Medium,S000581,S000582,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0084,Missed duplicate,Medium,S000582,S000583,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0085,Missed duplicate,Medium,S000643,S000645,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0086,Missed duplicate,Medium,S000644,S000645,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0087,Missed duplicate,Medium,S000648,S000649,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0088,Missed duplicate,Medium,S000649,S000650,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0089,Missed duplicate,Medium,S000659,S000660,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0090,Missed duplicate,Medium,S000660,S000661,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0091,Missed duplicate,Medium,S000662,S000663,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0092,Missed duplicate,Medium,S000682,S000685,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0093,Missed duplicate,Medium,S000683,S000685,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0094,Missed duplicate,Medium,S000684,S000685,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0095,Missed duplicate,Medium,S000686,S000688,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0096,Missed duplicate,Medium,S000687,S000688,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0097,Missed duplicate,Medium,S000697,S000698,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0098,Missed duplicate,Medium,S000701,S000704,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0099,Missed duplicate,Medium,S000702,S000704,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0100,Missed duplicate,Medium,S000703,S000704,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0101,Missed duplicate,Medium,S000721,S000723,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0102,Missed duplicate,High,S000722,S000723,40.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0103,Missed duplicate,Medium,S000723,S000724,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0104,Missed duplicate,Medium,S000756,S000758,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0105,Missed duplicate,Medium,S000757,S000758,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0106,Missed duplicate,Medium,S000760,S000761,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0107,Missed duplicate,Medium,S000794,S000796,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0108,Missed duplicate,Medium,S000795,S000796,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0109,Missed duplicate,Medium,S000816,S000817,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0110,Missed duplicate,Medium,S000821,S000822,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0111,Missed duplicate,Medium,S000822,S000823,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0112,Missed duplicate,Medium,S000831,S000833,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0113,Missed duplicate,Medium,S000832,S000833,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0114,Missed duplicate,Medium,S000836,S000837,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0115,Missed duplicate,Medium,S000836,S000838,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0116,Missed duplicate,Medium,S000837,S000838,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0117,Missed duplicate,Medium,S000837,S000839,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0118,Missed duplicate,Medium,S000838,S000839,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0119,Missed duplicate,Medium,S000861,S000862,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0120,Missed duplicate,Medium,S000874,S000875,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0121,Missed duplicate,Medium,S000875,S000876,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0122,Missed duplicate,Medium,S000899,S000900,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0123,Missed duplicate,Medium,S000913,S000914,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0124,Missed duplicate,Medium,S000920,S000922,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0125,Missed duplicate,Medium,S000921,S000922,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0126,Missed duplicate,Medium,S000945,S000946,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0127,Missed duplicate,Medium,S000947,S000950,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0128,Missed duplicate,Medium,S000948,S000950,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0129,Missed duplicate,Medium,S000949,S000950,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0130,Missed duplicate,Medium,S000953,S000954,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0131,Missed duplicate,Medium,S000962,S000963,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0132,Missed duplicate,Medium,S000962,S000965,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0133,Missed duplicate,Medium,S000963,S000964,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0134,Missed duplicate,Medium,S000963,S000965,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0135,Missed duplicate,Medium,S000964,S000965,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0136,Missed duplicate,High,S000969,S000971,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0137,Missed duplicate,High,S000970,S000971,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0138,Missed duplicate,Medium,S000999,S001000,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0139,Missed duplicate,Medium,S001007,S001008,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0140,Missed duplicate,Medium,S001014,S001016,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0141,Missed duplicate,Medium,S001015,S001016,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0142,Missed duplicate,Medium,S001054,S001055,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0143,Missed duplicate,Medium,S001055,S001056,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0144,Missed duplicate,Medium,S001070,S001071,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0145,Missed duplicate,High,S001072,S001073,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0146,Missed duplicate,Medium,S001085,S001086,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0147,Missed duplicate,Medium,S001086,S001087,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0148,Missed duplicate,Medium,S001122,S001123,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0149,Missed duplicate,Medium,S001123,S001124,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0150,Missed duplicate,Medium,S001123,S001125,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0151,Missed duplicate,Medium,S001141,S001142,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0152,Missed duplicate,Medium,S001185,S001186,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0153,Missed duplicate,Medium,S001186,S001187,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0154,Missed duplicate,Medium,S001186,S001188,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0155,Missed duplicate,Medium,S001193,S001194,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0156,Missed duplicate,Medium,S001218,S001219,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0157,Missed duplicate,Medium,S001234,S001235,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0158,Missed duplicate,Medium,S001235,S001236,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0159,Missed duplicate,High,S001239,S001240,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0160,Missed duplicate,High,S001239,S001241,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0161,Missed duplicate,Medium,S001252,S001253,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0162,Missed duplicate,Medium,S001253,S001254,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0163,Missed duplicate,Medium,S001253,S001255,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0164,Missed duplicate,High,S001257,S001258,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0165,Missed duplicate,High,S001270,S001272,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0166,Missed duplicate,High,S001271,S001272,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0167,Missed duplicate,High,S001272,S001273,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0168,Missed duplicate,Medium,S001275,S001276,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0169,Missed duplicate,Medium,S001276,S001277,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0170,Missed duplicate,Medium,S001281,S001283,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0171,Missed duplicate,Medium,S001282,S001283,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0172,Missed duplicate,Medium,S001297,S001299,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0173,Missed duplicate,Medium,S001297,S001300,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0174,Missed duplicate,Medium,S001298,S001299,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0175,Missed duplicate,Medium,S001298,S001300,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0176,Missed duplicate,Medium,S001299,S001300,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0177,Missed duplicate,Medium,S001311,S001312,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0178,Missed duplicate,Medium,S001320,S001321,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0179,Missed duplicate,Medium,S001321,S001322,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0180,Missed duplicate,Medium,S001365,S001367,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0181,Missed duplicate,Medium,S001366,S001367,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0182,Missed duplicate,Medium,S001370,S001371,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0183,Missed duplicate,Medium,S001371,S001372,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0184,Missed duplicate,Medium,S001373,S001374,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0185,Missed duplicate,Medium,S001381,S001382,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0186,Missed duplicate,Medium,S001382,S001383,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0187,Missed duplicate,Medium,S001382,S001384,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0188,Missed duplicate,Medium,S001387,S001388,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0189,Missed duplicate,Medium,S001387,S001390,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0190,Missed duplicate,Medium,S001388,S001389,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0191,Missed duplicate,Medium,S001388,S001390,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0192,Missed duplicate,Medium,S001389,S001390,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0193,Missed duplicate,Medium,S001398,S001399,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0194,Missed duplicate,Medium,S001399,S001400,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0195,Missed duplicate,Medium,S001415,S001416,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0196,Missed duplicate,Medium,S001421,S001422,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0197,Missed duplicate,Medium,S001422,S001423,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0198,Missed duplicate,High,S001439,S001440,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0199,Missed duplicate,High,S001445,S001446,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0200,Missed duplicate,High,S001446,S001447,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0201,Missed duplicate,Medium,S001461,S001462,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0202,Missed duplicate,Medium,S001462,S001463,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0203,Missed duplicate,Medium,S001465,S001466,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0204,Missed duplicate,Medium,S001466,S001467,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0205,Missed duplicate,High,S001472,S001474,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0206,Missed duplicate,High,S001473,S001474,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0207,Missed duplicate,Medium,S001487,S001488,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0208,Missed duplicate,Medium,S001488,S001489,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0209,Missed duplicate,Medium,S001508,S001510,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0210,Missed duplicate,Medium,S001509,S001510,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0211,Missed duplicate,Medium,S001510,S001511,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0212,Missed duplicate,Medium,S001516,S001517,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0213,Missed duplicate,High,S001546,S001547,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0214,Missed duplicate,High,S001561,S001562,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0215,Missed duplicate,High,S001564,S001565,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0216,Missed duplicate,High,S001568,S001570,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0217,Missed duplicate,High,S001568,S001571,25.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0218,Missed duplicate,High,S001569,S001570,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0219,Missed duplicate,High,S001569,S001571,25.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0220,Missed duplicate,High,S001570,S001571,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0221,Missed duplicate,Medium,S001587,S001589,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0222,Missed duplicate,Medium,S001588,S001589,47.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0223,Missed duplicate,Medium,S001589,S001590,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0224,Missed duplicate,Medium,S001605,S001606,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0225,Missed duplicate,High,S001605,S001607,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0226,Missed duplicate,High,S001606,S001607,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0227,Missed duplicate,Medium,S001606,S001608,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0228,Missed duplicate,High,S001607,S001608,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0229,Missed duplicate,Medium,S001617,S001618,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0230,Missed duplicate,High,S001618,S001619,35.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0231,Missed duplicate,High,S001629,S001630,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0232,Missed duplicate,High,S001630,S001631,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0233,Missed duplicate,Medium,S001635,S001636,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0234,Missed duplicate,Medium,S001636,S001637,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0235,Missed duplicate,Medium,S001641,S001642,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0236,Missed duplicate,Medium,S001641,S001643,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0237,Missed duplicate,Medium,S001642,S001643,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0238,Missed duplicate,Medium,S001645,S001646,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0239,Missed duplicate,Medium,S001648,S001651,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0240,Missed duplicate,Medium,S001649,S001651,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0241,Missed duplicate,Medium,S001650,S001651,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0242,Missed duplicate,Medium,S001653,S001654,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0243,Missed duplicate,Medium,S001661,S001662,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0244,Missed duplicate,Medium,S001662,S001663,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0245,Missed duplicate,Medium,S001690,S001691,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0246,Missed duplicate,Medium,S001692,S001693,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0247,Missed duplicate,Medium,S001695,S001697,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0248,Missed duplicate,Medium,S001696,S001697,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0249,Missed duplicate,Medium,S001730,S001732,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0250,Missed duplicate,Medium,S001731,S001732,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0251,Missed duplicate,Medium,S001732,S001733,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0252,Missed duplicate,High,S001734,S001735,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0253,Missed duplicate,Medium,S001740,S001741,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0254,Missed duplicate,Medium,S001742,S001743,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0255,Missed duplicate,High,S001747,S001748,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0256,Missed duplicate,Medium,S001751,S001752,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0257,Missed duplicate,Medium,S001752,S001753,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0258,Missed duplicate,Medium,S001752,S001754,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0259,Missed duplicate,Medium,S001775,S001776,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0260,Missed duplicate,Medium,S001776,S001777,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0261,Missed duplicate,Medium,S001783,S001786,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0262,Missed duplicate,Medium,S001784,S001786,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0263,Missed duplicate,Medium,S001785,S001786,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0264,Missed duplicate,Medium,S001809,S001810,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0265,Missed duplicate,Medium,S001811,S001812,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0266,Missed duplicate,Medium,S001812,S001813,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0267,Missed duplicate,High,S001821,S001822,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0268,Missed duplicate,Medium,S001858,S001860,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0269,Missed duplicate,Medium,S001859,S001860,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0270,Missed duplicate,Medium,S001863,S001864,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0271,Missed duplicate,Medium,S001869,S001871,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0272,Missed duplicate,Medium,S001870,S001871,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0273,Missed duplicate,Medium,S001880,S001881,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0274,Missed duplicate,Medium,S001881,S001882,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0275,Missed duplicate,Medium,S001904,S001905,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0276,Missed duplicate,High,S001947,S001948,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0277,Missed duplicate,Medium,S001954,S001955,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0278,Missed duplicate,Medium,S001963,S001966,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0279,Missed duplicate,Medium,S001964,S001966,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0280,Missed duplicate,Medium,S001965,S001966,52.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0281,Missed duplicate,Medium,S001970,S001971,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0282,Missed duplicate,High,S001972,S001973,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0283,Missed duplicate,High,S001973,S001974,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0284,Missed duplicate,Medium,S001975,S001976,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0285,Missed duplicate,Medium,S001976,S001977,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0286,Missed duplicate,Medium,S001976,S001978,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0287,Missed duplicate,Medium,S001988,S001991,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0288,Missed duplicate,Medium,S001989,S001991,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0289,Missed duplicate,Medium,S001990,S001991,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0290,Missed duplicate,Medium,S002000,S002003,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0291,Missed duplicate,Medium,S002001,S002003,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0292,Missed duplicate,Medium,S002002,S002003,57.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0293,Missed duplicate,Medium,S002014,S002015,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0294,Missed duplicate,Medium,S002015,S002016,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0295,Missed duplicate,Medium,S002015,S002017,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0296,Missed duplicate,Medium,S002026,S002027,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0297,Missed duplicate,Medium,S002079,S002080,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0298,Missed duplicate,High,S002084,S002087,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0299,Missed duplicate,High,S002085,S002087,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0300,Missed duplicate,High,S002086,S002087,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0301,Missed duplicate,Medium,S002095,S002096,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0302,Missed duplicate,Medium,S002108,S002109,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0303,Missed duplicate,Medium,S002111,S002112,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0304,Missed duplicate,Medium,S002113,S002114,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0305,Missed duplicate,High,S002134,S002135,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0306,Missed duplicate,Medium,S002136,S002138,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0307,Missed duplicate,Medium,S002137,S002138,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0308,Missed duplicate,Medium,S002144,S002146,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0309,Missed duplicate,Medium,S002145,S002146,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0310,Missed duplicate,High,S002149,S002150,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0311,Missed duplicate,Medium,S002160,S002161,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0312,Missed duplicate,Medium,S002160,S002162,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0313,Missed duplicate,High,S002161,S002162,25.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0314,Missed duplicate,Medium,S002171,S002172,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0315,Missed duplicate,Medium,S002193,S002194,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0316,Missed duplicate,Medium,S002201,S002202,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward

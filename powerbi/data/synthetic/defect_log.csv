@@ -1,0 +1,212 @@
+defect_id,defect_type,severity,record_id_a,record_id_b,match_score,engine_decision,root_cause,status
+DEF-0001,False merge,Critical,R000017,R002875,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0002,False merge,Critical,R000018,R002875,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0003,False merge,Critical,R000297,R002873,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0004,False merge,Critical,R000427,R002868,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0005,False merge,Critical,R000782,R002864,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0006,False merge,Critical,R001010,R002865,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0007,False merge,Critical,R001011,R002865,60.0,MANUAL_REVIEW,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0008,False merge,Critical,R001214,R002867,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0009,False merge,Critical,R001779,R002870,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0010,False merge,Critical,R001780,R002870,60.0,MANUAL_REVIEW,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0011,False merge,Critical,R001946,R002871,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0012,False merge,Critical,R001947,R002871,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0013,False merge,Critical,R001948,R002871,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0014,False merge,Critical,R002055,R002866,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0015,False merge,Critical,R002499,R002874,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0016,False merge,Critical,R002500,R002874,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0017,False merge,Critical,R002540,R002869,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0018,False merge,Critical,R002541,R002869,70.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0019,False merge,Critical,R002740,R002872,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0020,False merge,Critical,R002741,R002872,65.0,AUTO_MERGE,Same surname/DOB/address; national ID missing on one side,Closed - Unmerged
+DEF-0021,Missed duplicate,Medium,R000026,R000027,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0022,Missed duplicate,Medium,R000073,R000074,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0023,Missed duplicate,Medium,R000074,R000075,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0024,Missed duplicate,Medium,R000117,R000119,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0025,Missed duplicate,Medium,R000118,R000119,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0026,Missed duplicate,Medium,R000119,R000120,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0027,Missed duplicate,High,R000135,R000137,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0028,Missed duplicate,High,R000136,R000137,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0029,Missed duplicate,High,R000137,R000138,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0030,Missed duplicate,High,R000153,R000154,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0031,Missed duplicate,High,R000154,R000155,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0032,Missed duplicate,Medium,R000162,R000163,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0033,Missed duplicate,Medium,R000163,R000164,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0034,Missed duplicate,Medium,R000163,R000165,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0035,Missed duplicate,High,R000197,R000198,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0036,Missed duplicate,High,R000198,R000199,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0037,Missed duplicate,High,R000198,R000200,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0038,Missed duplicate,Medium,R000215,R000216,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0039,Missed duplicate,Medium,R000216,R000217,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0040,Missed duplicate,Medium,R000218,R000219,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0041,Missed duplicate,Medium,R000248,R000249,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0042,Missed duplicate,Medium,R000249,R000250,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0043,Missed duplicate,Medium,R000259,R000260,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0044,Missed duplicate,Medium,R000281,R000283,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0045,Missed duplicate,Medium,R000282,R000283,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0046,Missed duplicate,Medium,R000286,R000287,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0047,Missed duplicate,Medium,R000288,R000290,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0048,Missed duplicate,High,R000289,R000290,30.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0049,Missed duplicate,High,R000360,R000363,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0050,Missed duplicate,High,R000361,R000363,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0051,Missed duplicate,High,R000362,R000363,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0052,Missed duplicate,High,R000373,R000374,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0053,Missed duplicate,High,R000374,R000375,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0054,Missed duplicate,High,R000374,R000376,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0055,Missed duplicate,Medium,R000387,R000388,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0056,Missed duplicate,High,R000449,R000450,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0057,Missed duplicate,Medium,R000524,R000526,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0058,Missed duplicate,Medium,R000525,R000526,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0059,Missed duplicate,Medium,R000571,R000574,57.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0060,Missed duplicate,Medium,R000572,R000574,57.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0061,Missed duplicate,Medium,R000573,R000574,57.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0062,Missed duplicate,High,R000578,R000579,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0063,Missed duplicate,Medium,R000583,R000584,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0064,Missed duplicate,Medium,R000596,R000597,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0065,Missed duplicate,Medium,R000605,R000606,57.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0066,Missed duplicate,Medium,R000649,R000650,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0067,Missed duplicate,High,R000668,R000669,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0068,Missed duplicate,Medium,R000675,R000676,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0069,Missed duplicate,Medium,R000680,R000682,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0070,Missed duplicate,High,R000681,R000682,35.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0071,Missed duplicate,Medium,R000704,R000705,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0072,Missed duplicate,Medium,R000705,R000706,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0073,Missed duplicate,High,R000728,R000729,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0074,Missed duplicate,High,R000737,R000739,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0075,Missed duplicate,High,R000738,R000739,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0076,Missed duplicate,High,R000739,R000740,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0077,Missed duplicate,High,R000751,R000752,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0078,Missed duplicate,High,R000764,R000766,35.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0079,Missed duplicate,High,R000765,R000766,30.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0080,Missed duplicate,High,R000766,R000767,35.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0081,Missed duplicate,High,R000768,R000769,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0082,Missed duplicate,Medium,R000809,R000810,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0083,Missed duplicate,Medium,R000887,R000888,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0084,Missed duplicate,Medium,R000888,R000889,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0085,Missed duplicate,High,R000888,R000890,25.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0086,Missed duplicate,High,R000899,R000900,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0087,Missed duplicate,High,R000900,R000901,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0088,Missed duplicate,Medium,R000939,R000941,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0089,Missed duplicate,Medium,R000940,R000941,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0090,Missed duplicate,High,R000941,R000942,-5.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0091,Missed duplicate,High,R000943,R000944,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0092,Missed duplicate,Medium,R000988,R000990,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0093,Missed duplicate,Medium,R000989,R000990,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0094,Missed duplicate,Medium,R000998,R000999,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0095,Missed duplicate,Medium,R000999,R001000,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0096,Missed duplicate,Medium,R001015,R001016,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0097,Missed duplicate,Medium,R001016,R001017,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0098,Missed duplicate,High,R001030,R001033,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0099,Missed duplicate,High,R001031,R001033,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0100,Missed duplicate,High,R001032,R001033,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0101,Missed duplicate,Medium,R001034,R001035,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0102,Missed duplicate,High,R001035,R001036,,NOT_COMPARED,No shared blocking key (several fields changed),Closed - Merged by steward
+DEF-0103,Missed duplicate,Medium,R001046,R001047,62.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0104,Missed duplicate,High,R001094,R001096,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0105,Missed duplicate,High,R001095,R001096,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0106,Missed duplicate,High,R001124,R001125,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0107,Missed duplicate,High,R001131,R001134,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0108,Missed duplicate,High,R001132,R001134,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0109,Missed duplicate,High,R001133,R001134,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0110,Missed duplicate,High,R001142,R001143,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0111,Missed duplicate,Medium,R001151,R001154,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0112,Missed duplicate,Medium,R001152,R001154,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0113,Missed duplicate,High,R001153,R001154,20.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0114,Missed duplicate,Medium,R001162,R001163,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0115,Missed duplicate,Medium,R001221,R001223,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0116,Missed duplicate,Medium,R001222,R001223,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0117,Missed duplicate,Medium,R001232,R001233,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0118,Missed duplicate,Medium,R001233,R001234,46.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0119,Missed duplicate,Medium,R001233,R001235,49.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0120,Missed duplicate,Medium,R001305,R001307,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0121,Missed duplicate,Medium,R001306,R001307,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0122,Missed duplicate,Medium,R001332,R001334,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0123,Missed duplicate,Medium,R001333,R001334,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0124,Missed duplicate,Medium,R001334,R001335,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0125,Missed duplicate,High,R001336,R001337,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0126,Missed duplicate,High,R001337,R001338,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0127,Missed duplicate,Medium,R001635,R001636,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0128,Missed duplicate,Medium,R001636,R001637,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0129,Missed duplicate,High,R001706,R001707,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0130,Missed duplicate,Medium,R001723,R001724,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0131,Missed duplicate,Medium,R001735,R001737,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0132,Missed duplicate,Medium,R001736,R001737,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0133,Missed duplicate,Medium,R001764,R001766,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0134,Missed duplicate,High,R001765,R001766,15.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Closed - Merged by steward
+DEF-0135,Missed duplicate,High,R001795,R001798,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0136,Missed duplicate,High,R001796,R001798,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0137,Missed duplicate,High,R001797,R001798,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0138,Missed duplicate,Medium,R001819,R001820,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0139,Missed duplicate,Medium,R001820,R001821,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0140,Missed duplicate,High,R001850,R001851,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0141,Missed duplicate,Medium,R001859,R001860,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0142,Missed duplicate,High,R001887,R001888,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0143,Missed duplicate,High,R001888,R001889,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0144,Missed duplicate,High,R001888,R001890,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0145,Missed duplicate,Medium,R002035,R002036,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0146,Missed duplicate,Medium,R002037,R002038,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0147,Missed duplicate,Medium,R002092,R002094,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0148,Missed duplicate,Medium,R002093,R002094,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0149,Missed duplicate,Medium,R002094,R002095,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0150,Missed duplicate,Medium,R002120,R002122,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0151,Missed duplicate,Medium,R002121,R002122,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0152,Missed duplicate,Medium,R002122,R002123,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0153,Missed duplicate,Medium,R002159,R002161,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0154,Missed duplicate,Medium,R002160,R002161,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0155,Missed duplicate,Medium,R002162,R002163,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0156,Missed duplicate,High,R002169,R002171,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0157,Missed duplicate,High,R002170,R002171,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0158,Missed duplicate,Medium,R002199,R002200,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0159,Missed duplicate,Medium,R002200,R002201,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0160,Missed duplicate,Medium,R002204,R002206,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0161,Missed duplicate,Medium,R002204,R002207,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0162,Missed duplicate,Medium,R002205,R002206,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0163,Missed duplicate,Medium,R002205,R002207,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0164,Missed duplicate,Medium,R002206,R002207,50.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0165,Missed duplicate,High,R002217,R002218,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0166,Missed duplicate,High,R002217,R002219,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0167,Missed duplicate,High,R002223,R002224,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0168,Missed duplicate,High,R002224,R002225,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0169,Missed duplicate,Medium,R002240,R002241,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0170,Missed duplicate,Medium,R002241,R002242,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0171,Missed duplicate,High,R002246,R002248,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0172,Missed duplicate,High,R002247,R002248,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0173,Missed duplicate,High,R002248,R002249,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0174,Missed duplicate,High,R002346,R002347,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0175,Missed duplicate,High,R002354,R002355,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0176,Missed duplicate,Medium,R002398,R002399,59.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0177,Missed duplicate,Medium,R002398,R002400,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0178,Missed duplicate,Medium,R002399,R002400,49.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0179,Missed duplicate,High,R002434,R002435,40.0,NON_MATCH,Too many field differences (typos + moved address / ID error),Open
+DEF-0180,Missed duplicate,Medium,R002452,R002453,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0181,Missed duplicate,Medium,R002453,R002454,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0182,Missed duplicate,Medium,R002453,R002455,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0183,Missed duplicate,Medium,R002458,R002459,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0184,Missed duplicate,Medium,R002502,R002503,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0185,Missed duplicate,Medium,R002503,R002504,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0186,Missed duplicate,High,R002523,R002524,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0187,Missed duplicate,High,R002523,R002525,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0188,Missed duplicate,Medium,R002527,R002529,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0189,Missed duplicate,Medium,R002528,R002529,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0190,Missed duplicate,Medium,R002542,R002543,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0191,Missed duplicate,Medium,R002552,R002554,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0192,Missed duplicate,Medium,R002553,R002554,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0193,Missed duplicate,High,R002575,R002576,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0194,Missed duplicate,High,R002593,R002595,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0195,Missed duplicate,High,R002594,R002595,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0196,Missed duplicate,Medium,R002608,R002610,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0197,Missed duplicate,Medium,R002609,R002610,55.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0198,Missed duplicate,High,R002634,R002635,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0199,Missed duplicate,High,R002635,R002636,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0200,Missed duplicate,High,R002640,R002641,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0201,Missed duplicate,High,R002640,R002642,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0202,Missed duplicate,High,R002640,R002643,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0203,Missed duplicate,Medium,R002680,R002681,45.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0204,Missed duplicate,Medium,R002695,R002696,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0205,Missed duplicate,Medium,R002713,R002714,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0206,Missed duplicate,High,R002771,R002773,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0207,Missed duplicate,High,R002772,R002773,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0208,Missed duplicate,Medium,R002799,R002800,60.0,MANUAL_REVIEW,Score in review band - awaiting data steward decision,Closed - Merged by steward
+DEF-0209,Missed duplicate,High,R002819,R002820,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0210,Missed duplicate,High,R002819,R002821,,NOT_COMPARED,Record held back by critical DQ rule,Open
+DEF-0211,Missed duplicate,High,R002820,R002821,,NOT_COMPARED,Record held back by critical DQ rule,Open

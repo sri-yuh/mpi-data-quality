@@ -1,0 +1,14 @@
+metric,engine_only,after_steward_review
+source_records,2214.0,2214.0
+true_patients,1171.0,1171.0
+mpi_ids_created,1347.0,1200.0
+candidate_pairs_scored,1573.0,1573.0
+auto_merge_pairs,1219.0,1219.0
+manual_review_pairs,278.0,278.0
+review_pairs_that_are_true_matches,278.0,278.0
+true_positive_links,1238.0,1507.0
+false_positive_links (false merges / overlays),0.0,0.0
+false_negative_links (missed duplicates),316.0,47.0
+precision,1.0,1.0
+recall,0.7967,0.9698
+f1,0.8868,0.9847

@@ -1,0 +1,13 @@
+rule_id,rule_name,dimension,severity,owner_team,total_exceptions,open_exceptions,in_progress_exceptions,closed_exceptions
+DQ001,First name missing,Completeness,High,Registration,15,2,3,10
+DQ002,Last name missing,Completeness,High,Registration,0,0,0,0
+DQ003,DOB in the future,Validity,Critical,Registration,6,1,0,5
+DQ004,DOB implausible,Validity,High,Registration,12,2,0,10
+DQ005,Invalid gender code,Validity,Medium,Registration,15,0,3,12
+DQ006,National ID missing,Completeness,Medium,Registration,132,20,22,90
+DQ007,National ID bad format,Validity,High,Registration,5,1,0,4
+DQ008,Phone invalid,Validity,Low,Registration,0,0,0,0
+DQ009,Test / placeholder patient,Validity,Critical,IT - Integration,14,0,2,12
+DQ010,"Duplicate national ID, different person",Uniqueness,Critical,MPI Data Steward,3,0,2,1
+DQ011,Untrimmed / non-standard case,Consistency,Low,IT - Integration,139,11,29,99
+DQ012,National ID / DOB year mismatch,Consistency,Medium,Registration,0,0,0,0
